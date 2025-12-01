@@ -10,6 +10,10 @@
   networking.hostName = "pjb-backup";
   networking.domain = "duckdns.org";
 
+  nix = {
+    extraOptions = ''experimental-features = nix-command flakes'';
+  };
+
   services.openssh = {
     enable = true;
 
